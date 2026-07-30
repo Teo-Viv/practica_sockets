@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\PracticaSockets\Chat\bin\Debug\Chat.exe.config
+C:\Users\User\source\repos\PracticaSockets\Chat\bin\Debug\Chat.exe
+C:\Users\User\source\repos\PracticaSockets\Chat\bin\Debug\Chat.pdb
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.Properties.Resources.resources
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.csproj.GenerateResource.cache
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.exe
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.pdb
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.Form1.resources
+C:\Users\User\source\repos\PracticaSockets\Chat\obj\Debug\Chat.Form2.resources

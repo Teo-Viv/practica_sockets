@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\bin\Debug\net10.0\ServidorTCPTipoEco.exe
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\bin\Debug\net10.0\ServidorTCPTipoEco.deps.json
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\bin\Debug\net10.0\ServidorTCPTipoEco.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\bin\Debug\net10.0\ServidorTCPTipoEco.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\bin\Debug\net10.0\ServidorTCPTipoEco.pdb
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\refint\ServidorTCPTipoEco.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.pdb
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ServidorTCPTipoEco.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorTCPTipoEco\obj\Debug\net10.0\ref\ServidorTCPTipoEco.dll

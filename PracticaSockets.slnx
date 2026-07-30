@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="Chat/Chat.csproj" Id="17aa957b-4651-4581-8624-92836e2b0510" />
+  <Project Path="ClienteTCP/ClienteTCP.csproj" Id="c127f322-5e0a-42cc-9dcf-7279429f6ea2" />
+  <Project Path="ClienteTCPTipoEco/ClienteTCPTipoEco.csproj" Id="7809a146-1526-4c5f-9417-5aeb0d1816fc" />
+  <Project Path="ClienteUDP/ClienteUDP.csproj" Id="98042e33-9e61-41ff-bc06-56659b485a66" />
+  <Project Path="ClienteUDPBinario/ClienteUDPBinario..csproj" Id="40e7358a-a4ab-4eea-ba67-317ba7729ab5" />
+  <Project Path="PracticaSockets/PracticaSockets.csproj" />
+  <Project Path="ServidorTCP/ServidorTCP.csproj" Id="cce71518-6620-4953-8bf4-e46bb5e59594" />
+  <Project Path="ServidorTCPTipoEco/ServidorTCPTipoEco.csproj" Id="337afe8b-d521-4e54-ac58-413cd808c285" />
+  <Project Path="ServidorUDP/ServidorUDP.csproj" Id="75a097fd-d512-4c62-9dc4-d65ee4d0e165" />
+  <Project Path="ServidorUDPBinario/ServidorUDPBinario.csproj" Id="a9ccf3b6-aebb-4177-a2a6-6d2bd3c04b50" />
+  <Project Path="TimeoutUDP/TimeoutUDP.csproj" Id="806e7f95-8b3a-43cd-953d-d96fabb4ccdb" />
+</Solution>

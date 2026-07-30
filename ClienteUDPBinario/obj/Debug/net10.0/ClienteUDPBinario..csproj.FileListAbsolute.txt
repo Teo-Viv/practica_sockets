@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\bin\Debug\net10.0\ClienteUDPBinario..exe
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\bin\Debug\net10.0\ClienteUDPBinario..deps.json
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\bin\Debug\net10.0\ClienteUDPBinario..runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\bin\Debug\net10.0\ClienteUDPBinario..dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\bin\Debug\net10.0\ClienteUDPBinario..pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\refint\ClienteUDPBinario..dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ClienteUDPBinario..genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDPBinario\obj\Debug\net10.0\ref\ClienteUDPBinario..dll

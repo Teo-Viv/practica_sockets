@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\bin\Debug\net10.0\ClienteUDP.exe
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\bin\Debug\net10.0\ClienteUDP.deps.json
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\bin\Debug\net10.0\ClienteUDP.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\bin\Debug\net10.0\ClienteUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\bin\Debug\net10.0\ClienteUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\refint\ClienteUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ClienteUDP.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteUDP\obj\Debug\net10.0\ref\ClienteUDP.dll

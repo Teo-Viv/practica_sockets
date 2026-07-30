@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ClienteUDPBinario\\ClienteUDPBinario..csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ServidorUDPBinario\\ServidorUDPBinario.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\bin\Debug\net10.0\ServidorUDP.exe
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\bin\Debug\net10.0\ServidorUDP.deps.json
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\bin\Debug\net10.0\ServidorUDP.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\bin\Debug\net10.0\ServidorUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\bin\Debug\net10.0\ServidorUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\refint\ServidorUDP.dll
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ServidorUDP.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\ServidorUDP\obj\Debug\net10.0\ref\ServidorUDP.dll

@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\bin\Debug\net10.0\ClienteTCP.exe
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\bin\Debug\net10.0\ClienteTCP.deps.json
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\bin\Debug\net10.0\ClienteTCP.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\bin\Debug\net10.0\ClienteTCP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\bin\Debug\net10.0\ClienteTCP.pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\refint\ClienteTCP.dll
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.pdb
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ClienteTCP.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\ClienteTCP\obj\Debug\net10.0\ref\ClienteTCP.dll

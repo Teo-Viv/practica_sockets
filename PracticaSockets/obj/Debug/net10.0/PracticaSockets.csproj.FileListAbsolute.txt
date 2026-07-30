@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\bin\Debug\net10.0\PracticaSockets.exe
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\bin\Debug\net10.0\PracticaSockets.deps.json
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\bin\Debug\net10.0\PracticaSockets.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\bin\Debug\net10.0\PracticaSockets.dll
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\bin\Debug\net10.0\PracticaSockets.pdb
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.dll
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\refint\PracticaSockets.dll
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.pdb
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\PracticaSockets.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\PracticaSockets\obj\Debug\net10.0\ref\PracticaSockets.dll

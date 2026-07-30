@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\bin\Debug\net10.0\TimeoutUDP.exe
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\bin\Debug\net10.0\TimeoutUDP.deps.json
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\bin\Debug\net10.0\TimeoutUDP.runtimeconfig.json
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\bin\Debug\net10.0\TimeoutUDP.dll
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\bin\Debug\net10.0\TimeoutUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.AssemblyInfo.cs
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.dll
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\refint\TimeoutUDP.dll
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.pdb
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\TimeoutUDP.genruntimeconfig.cache
+C:\Users\User\source\repos\PracticaSockets\TimeoutUDP\obj\Debug\net10.0\ref\TimeoutUDP.dll

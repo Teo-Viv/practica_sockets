@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\PracticaSockets\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|c:\\users\\user\\source\\repos\\practicasockets\\chat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806E7F95-8B3A-43CD-953D-D96FABB4CCDB}|TimeoutUDP\\TimeoutUDP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\timeoutudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806E7F95-8B3A-43CD-953D-D96FABB4CCDB}|TimeoutUDP\\TimeoutUDP.csproj|solutionrelative:timeoutudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9CCF3B6-AEBB-4177-A2A6-6D2BD3C04B50}|ServidorUDPBinario\\ServidorUDPBinario.csproj|c:\\users\\user\\source\\repos\\practicasockets\\servidorudpbinario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9CCF3B6-AEBB-4177-A2A6-6D2BD3C04B50}|ServidorUDPBinario\\ServidorUDPBinario.csproj|solutionrelative:servidorudpbinario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A097FD-D512-4C62-9DC4-D65EE4D0E165}|ServidorUDP\\ServidorUDP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\servidorudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A097FD-D512-4C62-9DC4-D65EE4D0E165}|ServidorUDP\\ServidorUDP.csproj|solutionrelative:servidorudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{337AFE8B-D521-4E54-AC58-413CD808C285}|ServidorTCPTipoEco\\ServidorTCPTipoEco.csproj|c:\\users\\user\\source\\repos\\practicasockets\\servidortcptipoeco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{337AFE8B-D521-4E54-AC58-413CD808C285}|ServidorTCPTipoEco\\ServidorTCPTipoEco.csproj|solutionrelative:servidortcptipoeco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCE71518-6620-4953-8BF4-E46BB5E59594}|ServidorTCP\\ServidorTCP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\servidortcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCE71518-6620-4953-8BF4-E46BB5E59594}|ServidorTCP\\ServidorTCP.csproj|solutionrelative:servidortcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68E5F8AE-6DF1-FD30-9A61-00EA8E2FA530}|PracticaSockets\\PracticaSockets.csproj|c:\\users\\user\\source\\repos\\practicasockets\\practicasockets\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68E5F8AE-6DF1-FD30-9A61-00EA8E2FA530}|PracticaSockets\\PracticaSockets.csproj|solutionrelative:practicasockets\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E7358A-A4AB-4EEA-BA67-317BA7729AB5}|ClienteUDPBinario\\ClienteUDPBinario..csproj|c:\\users\\user\\source\\repos\\practicasockets\\clienteudpbinario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E7358A-A4AB-4EEA-BA67-317BA7729AB5}|ClienteUDPBinario\\ClienteUDPBinario..csproj|solutionrelative:clienteudpbinario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98042E33-9E61-41FF-BC06-56659B485A66}|ClienteUDP\\ClienteUDP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\clienteudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98042E33-9E61-41FF-BC06-56659B485A66}|ClienteUDP\\ClienteUDP.csproj|solutionrelative:clienteudp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7809A146-1526-4C5F-9417-5AEB0D1816FC}|ClienteTCPTipoEco\\ClienteTCPTipoEco.csproj|c:\\users\\user\\source\\repos\\practicasockets\\clientetcptipoeco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7809A146-1526-4C5F-9417-5AEB0D1816FC}|ClienteTCPTipoEco\\ClienteTCPTipoEco.csproj|solutionrelative:clientetcptipoeco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98042E33-9E61-41FF-BC06-56659B485A66}|ClienteUDP\\ClienteUDP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\clienteudp\\clienteudp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{98042E33-9E61-41FF-BC06-56659B485A66}|ClienteUDP\\ClienteUDP.csproj|solutionrelative:clienteudp\\clienteudp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C127F322-5E0A-42CC-9DCF-7279429F6EA2}|ClienteTCP\\ClienteTCP.csproj|c:\\users\\user\\source\\repos\\practicasockets\\clientetcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C127F322-5E0A-42CC-9DCF-7279429F6EA2}|ClienteTCP\\ClienteTCP.csproj|solutionrelative:clientetcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|C:\\Users\\User\\source\\repos\\PracticaSockets\\chat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|C:\\Users\\User\\source\\repos\\PracticaSockets\\chat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|C:\\Users\\User\\source\\repos\\PracticaSockets\\chat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|C:\\Users\\User\\source\\repos\\PracticaSockets\\chat\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|C:\\Users\\User\\source\\repos\\PracticaSockets\\chat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17AA957B-4651-4581-8624-92836E2B0510}|Chat\\Chat.csproj|solutionrelative:chat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorTCPTipoEco\\Program.cs",
+              "RelativeDocumentMoniker": "ServidorTCPTipoEco\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorTCPTipoEco\\Program.cs",
+              "RelativeToolTip": "ServidorTCPTipoEco\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:05:35.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorUDP\\Program.cs",
+              "RelativeDocumentMoniker": "ServidorUDP\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorUDP\\Program.cs",
+              "RelativeToolTip": "ServidorUDP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:37:17.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\TimeoutUDP\\Program.cs",
+              "RelativeDocumentMoniker": "TimeoutUDP\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\TimeoutUDP\\Program.cs",
+              "RelativeToolTip": "TimeoutUDP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T02:51:18.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteTCPTipoEco\\Program.cs",
+              "RelativeDocumentMoniker": "ClienteTCPTipoEco\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteTCPTipoEco\\Program.cs",
+              "RelativeToolTip": "ClienteTCPTipoEco\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:05:50.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.cs",
+              "RelativeDocumentMoniker": "Chat\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Chat\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:18:33.409Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorTCP\\Program.cs",
+              "RelativeDocumentMoniker": "ServidorTCP\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorTCP\\Program.cs",
+              "RelativeToolTip": "ServidorTCP\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T02:55:09.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\PracticaSockets\\Program.cs",
+              "RelativeDocumentMoniker": "PracticaSockets\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\PracticaSockets\\Program.cs",
+              "RelativeToolTip": "PracticaSockets\\Program.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:21:35.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorUDPBinario\\Program.cs",
+              "RelativeDocumentMoniker": "ServidorUDPBinario\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ServidorUDPBinario\\Program.cs",
+              "RelativeToolTip": "ServidorUDPBinario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T02:45:11.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDPBinario\\Program.cs",
+              "RelativeDocumentMoniker": "ClienteUDPBinario\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDPBinario\\Program.cs",
+              "RelativeToolTip": "ClienteUDPBinario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T02:45:53.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDP\\Program.cs",
+              "RelativeDocumentMoniker": "ClienteUDP\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDP\\Program.cs",
+              "RelativeToolTip": "ClienteUDP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T02:37:36.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClienteUDP.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDP\\ClienteUDP.csproj",
+              "RelativeDocumentMoniker": "ClienteUDP\\ClienteUDP.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteUDP\\ClienteUDP.csproj",
+              "RelativeToolTip": "ClienteUDP\\ClienteUDP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T02:44:04.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteTCP\\Program.cs",
+              "RelativeDocumentMoniker": "ClienteTCP\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\ClienteTCP\\Program.cs",
+              "RelativeToolTip": "ClienteTCP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T02:55:25.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.cs",
+              "RelativeDocumentMoniker": "Chat\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.cs",
+              "RelativeToolTip": "Chat\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:21:09.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.cs",
+              "RelativeDocumentMoniker": "Chat\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Chat\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:12:52.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.cs",
+              "RelativeDocumentMoniker": "Chat\\Form2.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.cs",
+              "RelativeToolTip": "Chat\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:24:46.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Chat\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form1.Designer.cs",
+              "RelativeToolTip": "Chat\\Form1.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:13:14.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "Chat\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\PracticaSockets\\Chat\\Form2.Designer.cs",
+              "RelativeToolTip": "Chat\\Form2.Designer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:18:40.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
